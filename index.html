@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Florería Eirian - Flores que Cuentan Historias</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav class="nav-principal">
+    <ul>
+        <li><a href="index.html">INICIO</a></li>
+        <li><a href="catalogo.html" class="active">CATÁLOGO</a></li>
+        <li><a href="contacto.html">CONTACTOS</a></li>
+    </ul>
+
+    <div class="nav-actions">
+        <div class="user-tools">
+            <button class="icon-btn" id="btn-search" title="Buscar">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+            
+            <a href="admin/login.html" class="icon-btn" id="btn-profile" title="Mi Cuenta">
+                <i class="fa-regular fa-user"></i>
+            </a>
+            
+            <a href="carrito.html" class="icon-btn cart-link" id="btn-cart" title="Ver Carrito">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span class="cart-count" id="contador-global-carrito">0</span>
+            </a>
+        </div>
+    </div>
+</nav>
+
+    <main>
+        
+        <section class="portada-hero" id="inicio">
+            <div class="presentacion-lado">
+                <div class="brand-hero">
+                    <div class="main-logo-container">
+                        <img src="img/logo2.jpg" alt="Logo Florería Eirian" class="logo-hero">
+                        <h1>EIRIAN</h1>
+                        <p class="slogan">Flores que cuentan historias</p>
+                    </div>
+                    
+                    <div class="botones-accion">
+                        <a href="catalogo.html" class="btn"><mark>VER CATÁLOGO</mark></a>
+                        <a href="contacto.html" class="btn" target="_blank">CONTACTO</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="imagen-lado-gigante">
+                <img src="img/fon4.jpg" alt="Eirian Florería Portada">
+            </div>
+        </section>
+
+        <section class="galeria-seccion" id="colecciones">
+            <h2>Nuestras Colecciones</h2>
+
+            <div class="carrusel-ventana">
+                <div class="carrusel-pista-rotativa">
+                    
+                    <article class="tarjeta-vertical">
+                        <figure>
+                            <img src="img/eterno1.jpg" alt="Ramos románticos de rosas">
+                        </figure>
+                        <div class="tarjeta-info">
+                            <span class="categoria">COLECCIÓN ETERNA</span>
+                            <h3>Línea Romance</h3>
+                            <p class="descripcion">Ramo exclusivo de rosas premium y follaje silvestre, diseñado a mano para contar tu historia.</p>
+                            <div class="detalles-compra">
+                                <span class="precio">S/45.00</span>
+                                <span class="disponibilidad">● Disponible</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta-vertical">
+                        <figure>
+                            <img src="img/eterno2.jpg" alt="Arreglos florales de condolencias">
+                        </figure>
+                        <div class="tarjeta-info">
+                            <span class="categoria">COLECCIÓN ETERNA</span>
+                            <h3>Arreglos de Condolencias</h3>
+                            <p class="descripcion">Ramo exclusivo de rosas premium y follaje silvestre, diseñado a mano para contar tu historia.</p>
+                            <div class="detalles-compra">
+                                <span class="precio">S/59.00</span>
+                                <span class="disponibilidad">● Disponible</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta-vertical">
+                        <figure>
+                            <img src="img/eterno3.jpg" alt="Ramos alegres para cumpleaños">
+                        </figure>
+                        <div class="tarjeta-info">
+                            <span class="categoria">COLECCIÓN ETERNA</span>
+                            <h3>Cumpleaños y Celebraciones</h3>
+                            <p class="descripcion">Ramo exclusivo de rosas premium y follaje silvestre, diseñado a mano para contar tu historia.</p>
+                            <div class="detalles-compra">
+                                <span class="precio">S/85.00</span>
+                                <span class="disponibilidad">● Disponible</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta-vertical">
+                        <figure>
+                            <img src="img/eterno4.jpg" alt="Plantas y Orquídeas de regalo">
+                        </figure>
+                        <div class="tarjeta-info">
+                            <span class="categoria">COLECCIÓN ETERNA</span>
+                            <h3>Plantas y Orquídeas</h3>
+                            <p class="descripcion">Ramo exclusivo de rosas premium y follaje silvestre, diseñado a mano para contar tu historia.</p>
+                            <div class="detalles-compra">
+                                <span class="precio">S/34.00</span>
+                                <span class="disponibilidad">● Disponible</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta-vertical">
+                        <figure>
+                            <img src="img/eterno5.jpg" alt="Cajas premium con girasoles">
+                        </figure>
+                        <div class="tarjeta-info">
+                            <span class="categoria">COLECCIÓN ETERNA</span>
+                            <h3>Cajas Premium</h3>
+                            <p class="descripcion">Ramo exclusivo de rosas premium y follaje silvestre, diseñado a mano para contar tu historia.</p>
+                            <div class="detalles-compra">
+                                <span class="precio">S/24.00</span>
+                                <span class="disponibilidad">● Disponible</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta-vertical">
+                        <figure>
+                            <img src="img/eterno6.jpg" alt="Ramos de novia para bodas">
+                        </figure>
+                        <div class="tarjeta-info">
+                            <span class="categoria">COLECCIÓN ETERNA</span>
+                            <h3>Diseños para Bodas</h3>
+                            <p class="descripcion">Ramo exclusivo de rosas premium y follaje silvestre, diseñado a mano para contar tu historia.</p>
+                            <div class="detalles-compra">
+                                <span class="precio">S/29.00</span>
+                                <span class="disponibilidad">● Disponible</span>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+ <section class="contenedor tarjeta-interactiva-seccion">
+    
+    <div class="tarjeta-bloque-blanco">
+        <h2>Galería Interactiva</h2>
+
+        <img 
+            id="imagen"
+            src=""
+            alt="Arreglo floral premium"
+            onmouseover="cambiarImagen()"
+            onmouseout="volverImagen()"
+        >
+
+        <p class="descripcion">
+            Al colocar el mouse sobre la imagen, esta cambiará por otra.  
+            Al retirar el mouse, volverá a la imagen inicial.
+        </p>
+    </div>
+
+</section>
+
+    </main>
+
+    <aside id="detalles">
+        <details>
+            <summary>Zonas de Envío a Domicilio</summary>
+            <p>Contamos con servicio de delivery express para toda la ciudad. Los pedidos realizados antes de las 12:00 p.m. pueden entregarse el mismo día.</p>
+        </details>
+    </aside>
+
+    <footer>
+        <p>Creado por Melissa Karen  2026 Florería Eirian</p>
+    </footer>
+
+    <a 
+      href="https://wa.me/51928527624?text=Hola,%20deseo%20más%20información%20sobre%20sus%20servicios%20de%20floreria%20eirian%20SRT.%20Mirian"
+      class="whatsapp"
+      target="_blank"
+      title="Escríbenos por WhatsApp">
+      <img 
+        src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" 
+        alt="WhatsApp">
+    </a>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

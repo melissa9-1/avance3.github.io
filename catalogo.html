@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo - Florería Eirian</title>
+    <link rel="stylesheet" href="catalogo.css">
+     <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+<nav class="nav-principal">
+ <ul>
+            <li><a href="index.html">INICIO</a></li>
+            <li><a href="catalogo.html" class="active">CATÁLOGO</a></li>
+            <li><a href="contacto.html">CONTACTOS</a></li>
+        </ul>
+
+
+    <div class="nav-actions">
+        <div class="user-tools">
+            <button class="icon-btn" id="btn-search" title="Buscar">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+            
+            <a href="admin/login.html" class="icon-btn" id="btn-profile" title="Mi Cuenta">
+                <i class="fa-regular fa-user"></i>
+            </a>
+            
+            <a href="carrito.html" class="icon-btn cart-link" id="btn-cart" title="Ver Carrito">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span class="cart-count" id="contador-global-carrito">0</span>
+            </a>
+        </div>
+
+        
+    </div>
+</nav>
+
+<div class="catalogo-layout">
+        
+    <aside class="sidebar-filtros">
+        <div class="bloque-filtro">
+            <h3>Buscador</h3>
+            <div class="buscador-contenedor">
+                <input type="text" id="input-busqueda" placeholder="Busca un ramo o flor...">
+                <i class="fa-solid fa-magnifying-glass icono-lupa"></i>
+            </div>
+            <button id="btn-limpiar" class="btn-limpiar">Limpiar filtros</button>
+        </div>
+
+        <div class="bloque-filtro">
+            <div class="categoria-header" id="toggle-categorias">
+                <h3>Categorías</h3>
+                <i class="fa-solid fa-chevron-up" id="icono-flecha"></i>
+            </div>
+            
+            <ul class="lista-checkboxes" id="lista-categorias">
+                <li>
+                    <label>
+                        <input type="checkbox" class="filtro-cat" value="Ramos eternos">
+                        Ramos eternos
+                    </label>
+                </li>
+                <li>
+                    <label>
+                        <input type="checkbox" class="filtro-cat" value="Cajas de Regalo">
+                        Cajas de Regalo
+                    </label>
+                </li>
+                <li>
+                    <label>
+                        <input type="checkbox" class="filtro-cat" value="Ramos florales">
+                        Ramos florales
+                    </label>
+                </li>
+                <li>
+                    <label>
+                        <input type="checkbox" class="filtro-cat" value="Ramos de Temporada">
+                        Ramos de Temporada
+                    </label>
+                </li>
+            </ul>
+        </div>
+    </aside>
+
+    <main class="contenido-productos">
+        <div class="grid-productos" id="grid-productos">
+            
+            <article class="tarjeta-catalogo" data-nombre="ramo flowers" data-categoria="Ramos eternos">
+                <div class="img-contenedor">
+                    <img src="img/eterno9.jpg" alt="Ramo flowers" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                    <span class="placeholder-text" style="display:none; color:#a0a0a0; font-size:0.9rem;"> Imagen Orquídea Blanca</span>
+                </div>
+                <h4>Ramo flowers</h4>
+                <div class="precio">S/ 35.00</div>
+                <button class="btn-agregar">
+                    AGREGAR <i class="fa-solid fa-cart-shopping"></i>
+                </button>
+            </article>
+
+            <article class="tarjeta-catalogo" data-nombre="caja 2 rosas rojas" data-categoria="Cajas de Regalo">
+                <div class="img-contenedor">
+                    <img src="img/eterno3.jpg" alt="caja 2 Rosas Rojas" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                    <span class="placeholder-text" style="display:none; color:#a0a0a0; font-size:0.9rem;"> Imagen Ramo Rosas</span>
+                </div>
+                <h4>caja 2 Rosas Rojas</h4>
+                <div class="precio">S/ 45.00</div>
+                <button class="btn-agregar">
+                    AGREGAR <i class="fa-solid fa-cart-shopping"></i>
+                </button>
+            </article>
+
+            <article class="tarjeta-catalogo" data-nombre="orquidea blanca" data-categoria="Ramos florales">
+                <div class="img-contenedor">
+                    <img src="img/eterno1.jpg" alt="Orquídea Blanca" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                    <span class="placeholder-text" style="display:none; color:#a0a0a0; font-size:0.9rem;"> Imagen Orquídea Blanca</span>
+                </div>
+                <h4>Orquídea Blanca</h4>
+                <div class="precio">S/ 54.00</div>
+                <button class="btn-agregar">
+                    AGREGAR <i class="fa-solid fa-cart-shopping"></i>
+                </button>
+            </article>
+
+            <article class="tarjeta-catalogo" data-nombre="dulce suspiro" data-categoria="Ramos eternos">
+                <div class="img-contenedor">
+                    <img src="img/eterno2.jpg" alt="Dulce suspiro" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                    <span class="placeholder-text" style="display:none; color:#a0a0a0; font-size:0.9rem;"> Imagen Orquídea Blanca</span>
+                </div>
+                <h4>Dulce suspiro</h4>
+                <div class="precio">S/ 60.00</div>
+                <button class="btn-agregar">
+                    AGREGAR <i class="fa-solid fa-cart-shopping"></i>
+                </button>
+            </article>
+            
+            <article class="tarjeta-catalogo" data-nombre="caja en forma de corazon" data-categoria="Cajas de Regalo">
+                <div class="img-contenedor">
+                    <img src="img/eterno5.jpg" alt="caja en forma de corazón" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                    <span class="placeholder-text" style="display:none; color:#a0a0a0; font-size:0.9rem;"> Imagen Orquídea Blanca</span>
+                </div>
+                <h4>caja en forma de corazon</h4>
+                <div class="precio">S/ 20.00</div>
+                <button class="btn-agregar">
+                    AGREGAR <i class="fa-solid fa-cart-shopping"></i>
+                </button>
+            </article>
+            
+            <article class="tarjeta-catalogo" data-nombre="flores rosas" data-categoria="Ramos de Temporada">
+                <div class="img-contenedor">
+                    <img src="img/eterno7.jpg" alt="flores rosas" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                    <span class="placeholder-text" style="display:none; color:#a0a0a0; font-size:0.9rem;"> Imagen Orquídea Blanca</span>
+                </div>
+                <h4>flores rosas</h4>
+                <div class="precio">S/ 40.00</div>
+                <button class="btn-agregar">
+                    AGREGAR <i class="fa-solid fa-cart-shopping"></i>
+                </button>
+            </article>
+            
+        </div>
+    </main>
+</div>
+               
+
+            </div>
+        </main>
+
+    </div>
+
+    <footer>
+        <p>Creado por Melissa Karen | © 2026 Florería Eirian</p>
+    </footer>
+    
+<a 
+  href="https://wa.me/51928527624?text=Hola,%20deseo%20más%20información%20sobre%20sus%20servicios%20de%20floreria%20eirian%20SRT.%20Mirian"
+  class="whatsapp"
+  target="_blank"
+  title="Escríbenos por WhatsApp">
+  <img 
+    src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" 
+    alt="WhatsApp">
+</a>
+
+
+     <script src="script-catalogo.js"></script>
+</body>
+</html>

@@ -1,0 +1,141 @@
+/*  estilo de formulario de contacto */
+
+/* Contenedor principal que centra el formulario en la pantalla */
+.contacto-seccion {
+    clear: both;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+    background-color: #ffffff; /* Fondo blanco limpio para contrastar */
+    min-height: 75vh;          /* Asegura que ocupe buena parte de la pantalla */
+}
+
+/* La tarjeta o caja del formulario */
+.contacto-contenedor {
+    max-width: 550px;          /* Ancho elegante y controlado */
+    width: 100%;
+    text-align: center;
+    background-color: #fbf9f6; /* Fondo crema idéntico al de tus tarjetas de flores */
+    padding: 40px 35px;
+    border-radius: 24px;       /* Bordes redondeados y suaves */
+    box-shadow: 0 10px 30px rgba(142, 132, 115, 0.06); /* Sombra muy fina */
+}
+
+/* Subtítulo o categoría pequeña en dorado */
+.contacto-contenedor .categoria {
+    display: block;
+    font-size: 0.75rem;
+    color: #b5945b;            /* Tono oro viejo */
+    letter-spacing: 3px;       /* Espaciado de letras elegante */
+    font-weight: 400;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+/* Título de la sección */
+.contacto-contenedor h2 {
+    font-family: 'Playfair Display', 'Georgia', serif; /* Letra de revista sofisticada */
+    font-size: 2rem;
+    color: #1a2922;            /* Tu verde noche característico */
+    margin-bottom: 12px;
+    font-weight: 500;
+}
+
+/* Texto de introducción */
+.contacto-subtitulo {
+    font-size: 0.85rem;
+    color: #6b705c;            /* Gris verdoso suave */
+    line-height: 1.6;
+    margin-bottom: 30px;
+    font-weight: 300;
+}
+
+/* Estructura del formulario en columna */
+.contacto-formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;                 /* Espaciado idéntico entre cada campo */
+    text-align: left;          /* Etiquetas alineadas a la izquierda */
+}
+
+/* Bloques de etiqueta + caja de texto */
+.grupo-input {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* Estilo de los textos de los labels */
+.grupo-input label {
+    font-size: 0.75rem;
+    color: #2f3e36;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* Cajas de entrada (Inputs) y área de texto (Textarea) */
+.grupo-input input,
+.grupo-input textarea {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #e2ded8; /* Borde suave que no ensucia la vista */
+    border-radius: 12px;       /* Esquinas curvas sutiles */
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 0.9rem;
+    color: #2f3e36;
+    background-color: #ffffff;
+    transition: all 0.3s ease; /* Transición suave para los efectos visuales */
+    outline: none;
+}
+
+/* Ajuste específico para el área del mensaje */
+.grupo-input textarea {
+    resize: none;              /* Evita que el usuario deforme la caja estirándola */
+}
+
+/* Efecto estético cuando el cliente hace clic para escribir */
+.grupo-input input:focus,
+.grupo-input textarea:focus {
+    border-color: #b5945b;     /* El borde se vuelve dorado */
+    box-shadow: 0 0 0 3px rgba(181, 148, 91, 0.1); /* Brillo dorado de fondo */
+}
+
+/* Botón Premium de Envío */
+.btn-enviar {
+    margin-top: 10px;
+    width: 100%;
+    height: 50px;
+    background-color: #1a2922; /* Fondo verde oscuro refinado */
+    color: #ffffff;
+    border: none;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Efecto al pasar el cursor sobre el botón */
+.btn-enviar:hover {
+    background-color: #b5945b; /* Cambia a dorado boutique */
+    transform: translateY(-2px); /* Eleva el botón un milímetro */
+}
+
+/* Responsive: Adaptación perfecta para pantallas de Celulares */
+@media (max-width: 480px) {
+    .contacto-seccion {
+        padding: 30px 15px;
+    }
+    .contacto-contenedor {
+        padding: 30px 20px;
+    }
+    .contacto-contenedor h2 {
+        font-size: 1.6rem;
+    }
+}
+
+
+

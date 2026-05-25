@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tu Selección - Florería Eirian</title>
+    <link rel="stylesheet" href="carrito.css">
+    <link rel="stylesheet" href="estilos.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="nav-principal">
+        <ul>
+            <li><a href="index.html">INICIO</a></li>
+            <li><a href="catalogo.html" class="active">CATÁLOGO</a></li>
+            <li><a href="contacto.html">CONTACTOS</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <div class="user-tools">
+                <button class="icon-btn" id="btn-search" title="Buscar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+                
+                <a href="admin/login.html" class="icon-btn" id="btn-profile" title="Mi Cuenta">
+                    <i class="fa-regular fa-user"></i>
+                </a>
+                
+                <a href="carrito.html" class="icon-btn cart-link" id="btn-cart" title="Ver Carrito">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-count" id="contador-global-carrito">0</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="header-retorno">
+        <a href="catalogo.html" class="btn-volver">
+            <i class="fa-solid fa-arrow-left"></i> VOLVER A LA TIENDA
+        </a>
+    </header>
+
+    <main class="carrito-main-container">
+        
+        <h1 class="titulo-carrito">Tu Selección de Naturaleza</h1>
+
+        <div class="carrito-layout">
+            
+            <section class="seccion-carrito-lista" id="contenedor-productos-carrito">
+                <div class="caja-blanca-carrito">
+                    <div class="contenedor-vacio-punteado">
+                        <div class="icono-cesta-wrapper">
+                            <i class="fa-solid fa-basket-shopping icono-cesta"></i>
+                        </div>
+                        <p class="texto-vacio">Tu carrito está vacío. ¡Explora nuestras flores!</p>
+                        <a href="catalogo.html" class="btn-ir-catalogo">IR AL CATÁLOGO</a>
+                    </div>
+                </div>
+            </section>
+
+            <aside class="seccion-resumen-pago">
+                <div class="caja-blanca-resumen">
+                    <h2 class="titulo-resumen">Resumen del Pedido</h2>
+                    
+                    <div class="linea-detalle">
+                        <span>Subtotal</span>
+                        <span class="monto-atenuado">S/ <span id="resumen-subtotal">0.00</span></span>
+                    </div>
+                    
+                    <div class="linea-detalle">
+                        <span>IGV (18%)</span>
+                        <span class="monto-atenuado">S/ <span id="resumen-igv">0.00</span></span>
+                    </div>
+
+                    <div class="linea-total">
+                        <span class="label-total">Total</span>
+                        <span class="monto-total">S/ <span id="resumen-total">0.00</span></span>
+                    </div>
+
+                    <button class="btn-continuar-pago">CONTINUAR AL PAGO</button>
+                    <a href="catalogo.html" class="link-seguir-comprando">Seguir comprando</a>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <script src="script-carrito.js"></script>
+
+</body>
+</html>

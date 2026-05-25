@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Florería Eirian</title>
+    <link rel="stylesheet" href="estilos.css">
+     <link rel="stylesheet" href="contacto.css">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+<nav class="nav-principal">
+     <ul>
+            <li><a href="index.html">INICIO</a></li>
+            <li><a href="catalogo.html" class="active">CATÁLOGO</a></li>
+            <li><a href="contacto.html">CONTACTOS</a></li>
+        </ul>
+
+
+    <div class="nav-actions">
+        <div class="user-tools">
+            <button class="icon-btn" id="btn-search" title="Buscar">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+            
+            <a href="admin/login.html" class="icon-btn" id="btn-profile" title="Mi Cuenta">
+                <i class="fa-regular fa-user"></i>
+            </a>
+            
+            <a href="carrito.html" class="icon-btn cart-link" id="btn-cart" title="Ver Carrito">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span class="cart-count" id="contador-global-carrito">0</span>
+            </a>
+        </div>
+
+        
+    </div>
+</nav>
+
+    <main class="contacto-main">
+        <section class="contacto-seccion">
+            <div class="contacto-contenedor">
+                <span class="categoria">¿TIENES ALGUNA DUDA?</span>
+                <h2>Escríbenos un Mensaje</h2>
+                <p class="contacto-subtitulo">Cuéntanos qué historia deseas transmitir hoy y te ayudaremos a diseñar el arreglo perfecto.</p>
+                
+             <form action="#" method="POST" class="contacto-formulario">
+    
+    <div class="grupo-input">
+        <label for="nombre">Nombre Completo</label>
+        <input type="text" 
+               id="nombre" 
+               name="nombre" 
+               placeholder="Ej. Melissa Karen" 
+               minlength="3" 
+               maxlength="50" 
+               pattern="^[A-Za-záéíóúÁÉÍÓÚñÑ ]+$"
+               title="El nombre solo debe contener letras y espacios."
+               required>
+    </div>
+<div class="grupo-input">
+    <label for="telefono">Número de Teléfono / WhatsApp</label>
+    <input type="tel" 
+           id="telefono" 
+           name="telefono" 
+           placeholder="Ej. 987654321" 
+           maxlength="9"
+           pattern="^9[0-9]{8}$"
+           title="El número debe empezar con 9 y tener exactamente 9 dígitos."
+           oninput="this.value = this.value.replace(/[^0-9]/g, '');"
+           required>
+</div>
+    <div class="grupo-input">
+        <label for="mensaje">¿En qué podemos ayudarte?</label>
+        <textarea id="mensaje" 
+                  name="mensaje" 
+                  rows="5" 
+                  minlength="10" 
+                  maxlength="500"
+                  placeholder="Cuéntanos sobre tu evento, el diseño que buscas..." 
+                  title="Por favor, escribe un mensaje un poco más detallado (mínimo 10 caracteres)."
+                  required></textarea>
+    </div>
+
+    <button type="submit" class="btn-enviar">ENVIAR MENSAJE</button>
+</form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Creado por Melissa Karen | © 2026 Florería Eirian</p>
+    </footer>
+
+ <a 
+  href="https://wa.me/51928527624?text=Hola,%20deseo%20más%20información%20sobre%20sus%20servicios%20de%20floreria%20eirian%20SRT.%20Mirian"
+  class="whatsapp"
+  target="_blank"
+  title="Escríbenos por WhatsApp">
+  <img 
+    src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" 
+    alt="WhatsApp">
+</a>
+
+<script src="script.js"></script>
+
+</body>
+</html>

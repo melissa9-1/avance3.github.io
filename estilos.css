@@ -1,0 +1,582 @@
+/* ==========================================================================
+   RESET Y CONFIGURACIÓN GENERAL
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    background-color: #ffffff;
+    color: #2f3e36;
+    overflow-x: hidden; 
+}
+
+header {
+    display: flex;
+    justify-content: flex-start; /* Cambiado a flex-start para que se alinee a la izquierda como en tu captura */
+    padding-top: 20px;
+    padding-left: 40px;          /* Espaciado para que no quede pegado al borde de la pantalla */
+}
+
+/* 👇 ¡AÑADE ESTA REGLA JUSTO AQUÍ! 👇 */
+.logo-top img {
+    width: 60px;   /* Ajusta este número (ej. 150px, 180px) hasta que tenga el tamaño que desees */
+    height: auto;   /* Esto evita que el logo se estire o se deforme */
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 25px 40px;
+    border-bottom: 1px solid #f0f3f1;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    margin: 0 auto; 
+    gap: 35px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #2f3e36;
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 2px;
+}
+
+.nav-icons {
+    display: flex;
+    gap: 15px;
+    font-size: 0.9rem;
+}
+
+/* ==========================================================================
+   SECCIÓN 1: PORTADA PRINCIPAL INDEPENDIENTE
+   ========================================================================== */
+.portada-hero {
+    display: flex;
+    width: 100%;
+    height: 85vh;            /* Altura fija para que contenga bien la imagen */
+    align-items: stretch;
+    background-color: #ffffff;
+    margin-bottom: 60px;     /* 👈 ¡ESTO ES CLAVE! Empuja la galería hacia abajo */
+    position: relative;      /* Evita colapsos de elementos posicionados */
+}
+
+/* Lado izquierdo texto */
+.presentacion-lado {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px;
+}
+
+.main-logo-container {
+    margin-bottom: 30px;
+}
+
+.main-logo-container h1 {
+    font-size: 1.5rem; 
+    letter-spacing: 3px; 
+    margin-top: 10px; 
+    color: #1b4332;
+}
+
+.botones-accion {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.btn {
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 20px;
+    border: 1px solid #74c69d;
+    color: #40916c;
+    font-size: 0.65rem;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    background: transparent;
+    width: 150px;
+    height: 45px;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #40916c;
+    color: white;
+    border-color: #40916c;
+}
+
+mark {
+    background: none;
+    color: inherit;
+    font-weight: inherit;
+}
+
+/* Lado derecho con la foto gigante limpia */
+.imagen-lado-gigante {
+    flex: 1;
+    height: 80vh;      /* 1. Limitamos la altura máxima del contenedor al 80% de la pantalla */
+    overflow: hidden;  /* 2. Corta cualquier excedente para que no empuje el contenido hacia abajo */
+}
+
+.imagen-lado-gigante img {
+    width: 100%;       /* 3. Volvemos al 100% para que llene el contenedor de forma exacta */
+    height: 100%;      /* 4. Obliga a la imagen a respetar la altura del contenedor sin salirse */
+    object-fit: cover; /* 5. Hace que la imagen se adapte mágicamente sin deformarse ni estirarse */
+    object-position: center; /* Centra el encuadre de la foto */
+}
+
+
+.galeria-seccion {
+    clear: both;             /* 👈 Obliga a esta sección a empezar estrictamente abajo de la portada */
+    display: block;          /* Asegura que se comporte como un bloque independiente */
+    max-width: 1400px;
+    margin: 40px auto 60px auto; /* Ajustamos los márgenes de forma controlada */
+    padding: 0 40px;
+    width: 100%;
+}
+
+.carrusel-ventana {
+    width: 100%;
+    overflow: hidden;        /* Esto evita que las tarjetas se desborden hacia los lados o arriba */
+    padding: 20px 0;
+    display: block;
+}
+
+
+.carrusel-pista-rotativa {
+    display: flex;
+    gap: 25px;
+    width: max-content;
+    animation: rotarCarrusel 25s linear infinite;
+}
+
+
+.carrusel-pista-rotativa:hover {
+    animation-play-state: paused;
+}
+
+.tarjeta-vertical {
+    width: 330px; 
+    flex-shrink: 0;
+}
+
+figure {
+    width: 100%;
+}
+
+figure img {
+    width: 100%;
+    height: 480px; 
+    object-fit: cover;
+    border-radius: 18px; 
+    box-shadow: 0 4px 25px rgba(0,0,0,0.03);
+}
+
+figcaption {
+    display: none; 
+}
+
+
+@keyframes rotarCarrusel {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(calc(-100% / 2)); }
+}
+
+
+aside {
+    max-width: 1300px;
+    margin: 60px auto 40px auto;
+    padding: 0 40px;
+    width: 100%;
+}
+
+details {
+    padding: 18px;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    background-color: #f8f9fa;
+}
+
+summary {
+    cursor: pointer;
+    font-weight: 500;
+    color: #1b4332;
+    outline: none;
+}
+
+footer {
+    max-width: 1300px;
+    margin: 80px auto 30px auto;
+    text-align: center;
+    padding: 30px 0;
+    border-top: 1px solid #f0f3f1;
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+    color: #a3b18a;
+}
+
+
+@media (max-width: 968px) {
+    .portada-hero {
+        flex-direction: column; /* Cambia a vertical en celulares */
+        min-height: auto;
+    }
+
+    .presentacion-lado {
+        padding: 40px 20px;
+    }
+
+    .imagen-lado-gigante {
+        height: 380px; /* Tamaño controlado de imagen de portada en móvil */
+        width: 100%;
+    }
+
+    .galeria-seccion {
+        margin-top: 60px; /* Ajuste de espacio para celulares */
+    }
+
+    .tarjeta-vertical {
+        width: 230px; /* Tarjetas más compactas en móvil */
+    }
+
+    figure img {
+        height: 350px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .botones-accion {
+        flex-direction: column;
+        width: 100%;
+        align-items: center;
+    }
+
+    .btn {
+        width: 85%;
+    }
+}
+
+
+/* ==========================================================================
+   DISEÑO LUXURY BOUTIQUE del carrusel- FLORERÍA EIRIAN
+   ========================================================================== */
+
+/* 1. Contenedor General de la Tarjeta (Imagen + Texto) */
+.tarjeta-vertical {
+    width: 350px; 
+    flex-shrink: 0;
+    background-color: #fbf9f6; /* Fondo crema suave muy elegante */
+    border-radius: 24px;       /* Bordes más suaves y redondeados */
+    padding: 15px;             /* Espacio interno tipo marco */
+    box-shadow: 0 10px 30px rgba(142, 132, 115, 0.08); /* Sombra difuminada premium */
+    transition: transform 0.4s ease;
+}
+
+.tarjeta-vertical:hover {
+    transform: translateY(-5px); /* Pequeño efecto flotante al pasar el mouse */
+}
+
+/* 2. Ajuste de la Imagen del Ramo */
+figure img {
+    width: 100%;
+    height: 450px; 
+    object-fit: cover;
+    border-radius: 18px; /* Bordes redondeados dentro del marco */
+}
+
+/* 3. Bloque de Textos Centrados */
+.tarjeta-info {
+    padding: 25px 10px 15px 10px;
+    text-align: center; /* Alineación central simétrica */
+}
+
+/* Categoría en Dorado Elegante */
+.tarjeta-info .categoria {
+    display: block;
+    font-size: 0.75rem;
+    color: #b5945b; /* Dorado sutil */
+    letter-spacing: 3px; /* Letras más separadas */
+    font-weight: 400;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+/* Título con Tipografía Fina (Estilo Editorial) */
+.tarjeta-info h3 {
+    font-family: 'Playfair Display', 'Georgia', serif; /* Cambiamos a letra con serifas */
+    font-size: 1.5rem;
+    color: #1a2922; /* Verde noche casi negro */
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+/* Descripción del Producto */
+.tarjeta-info .descripcion {
+    font-size: 0.85rem;
+    color: #4a4a4a; 
+    line-height: 1.6; /* Mayor espacio entre renglones */
+    margin-bottom: 20px;
+    font-weight: 300;
+}
+
+/* Contenedor de Precio y Estado */
+.detalles-compra {
+    display: flex;
+    flex-direction: column; /* Apilados uno abajo del otro */
+    gap: 5px;
+    align-items: center;
+}
+
+/* Precio Destacado en Oro Viejo */
+.tarjeta-info .precio {
+    font-family: 'Playfair Display', 'Georgia', serif;
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: #94743c; /* Dorado oscuro */
+}
+
+/* Disponibilidad Sutil */
+.tarjeta-info .disponibilidad {
+    font-size: 0.75rem;
+    color: #2f3e36;
+    font-weight: 400;
+}
+
+
+
+
+/* ==========================================================================
+   Estilo y Color de los Íconos (Solución Directa)
+   ========================================================================== */
+
+/* Apuntamos DIRECTAMENTE a la etiqueta <i> dentro de tus contenedores */
+.user-tools .icon-btn i,
+.social-icons a i {
+    color: #c5a059 !important; /* El !important asegura que ningún otro estilo lo opaque */
+    font-size: 20px; /* Tamaño de los íconos */
+    transition: transform 0.2s ease;
+}
+
+/* Quitamos los bordes y fondos raros que los botones traen por defecto de los navegadores */
+.icon-btn {
+    background: transparent !important;
+    border: none !important;
+    padding: 0;
+    margin: 0;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Efecto hover directo al ícono */
+.user-tools .icon-btn:hover i,
+.social-icons a:hover i {
+    transform: scale(1.1);
+    opacity: 0.8;
+}
+
+/* Ajuste posicional para la bolsa y su número */
+.cart-link {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.cart-count {
+    position: absolute;
+    top: -7px;
+    right: -10px;
+    background-color: #ff4d4d;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    font-weight: bold;
+    border-radius: 50%;
+    padding: 2px 5px;
+    min-width: 14px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+    z-index: 10; /* Asegura que quede por encima del ícono de la bolsa */
+}
+
+
+
+/* BOTÓN FLOTANTE DE WHATSAPP */
+.whatsapp {
+  position: fixed;
+  width: 65px;
+  height: 65px;
+  right: 25px;
+  bottom: 25px;
+  background: #3a91c4; /* El tono azul exacto de tu círculo externo */
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+  z-index: 1000;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efecto al pasar el mouse por encima */
+.whatsapp:hover {
+  transform: scale(1.1);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+/* El icono verde de WhatsApp centrado */
+.whatsapp img {
+  width: 42px;
+  height: 42px;
+  background: #46b04a; /* El verde característico de la burbuja */
+  border-radius: 50%;
+  padding: 2px; /* Margen interno para que se note el borde del icono */
+}
+
+/* EL EFECTO DE PULSO (El halo amarillo/verde claro de fondo) */
+.whatsapp::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(225, 238, 212, 0.6); /* El tono beige/verdoso claro de la foto */
+  border-radius: 50%;
+  z-index: -1;
+  animation: pulsoEirian 2s infinite ease-out;
+}
+
+@keyframes pulsoEirian {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1.4); /* Se expande suavemente hacia afuera */
+    opacity: 0;
+  }
+}
+
+/* ADAPTACIÓN PARA PANTALLAS MÓVILES */
+@media (max-width: 600px) {
+  .whatsapp {
+    width: 55px;
+    height: 55px;
+    right: 20px;
+    bottom: 20px;
+  }
+
+  .whatsapp img {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+
+
+
+
+/* Estilos generales de la imagen que cambia  */
+/* ==========================================================================
+   GALERÍA INTERACTIVA COLOA EN EL CENTRO DE LA WEB (CORREGIDO)
+   ========================================================================== */
+
+/* 1. SECCIÓN CONTENEDORA: Ocupa todo el ancho de la web para poder centrar */
+section.contenedor.tarjeta-interactiva-seccion {
+    display: flex !important;    /* Forzamos el comportamiento flexible */
+    justify-content: center;     /* Centrado horizontal perfecto */
+    align-items: center;         /* Centrado vertical */
+    width: 100% !important;      /* Obligamos a que use todo el ancho de la pantalla */
+    max-width: 100% !important;  /* Rompe cualquier límite heredado de la izquierda */
+    padding: 60px 20px;          /* Espaciado arriba y abajo de la sección */
+    background-color: #f4f7fb;   /* Fondo gris/azul sutil */
+    box-sizing: border-box;
+    clear: both;                 /* Evita interferencias con flotantes anteriores */
+}
+
+/* 2. LA TARJETA BLANCA INTERNA */
+.tarjeta-bloque-blanco {
+    background: #ffffff;
+    width: 100%;
+    max-width: 700px;            /* Tamaño máximo ideal para la tarjeta */
+    padding: 35px;
+    border-radius: 24px;         /* Esquinas redondeadas idénticas a tu diseño */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08); /* Sombra suave */
+    text-align: center;
+}
+
+/* 3. TÍTULO INTERNO */
+.tarjeta-bloque-blanco h2 {
+    color: #0b4c73;
+    font-family: 'Arial', sans-serif;
+    font-size: 28px;
+    margin-top: 0;
+    margin-bottom: 25px;
+    font-weight: 700;
+}
+
+/* 4. LA IMAGEN INTERACTIVA (100% RESPONSIVA) */
+.tarjeta-bloque-blanco img {
+    width: 100%;                 /* Se adapta al ancho de la tarjeta blanca */
+    height: auto;
+    max-height: 450px;
+    border-radius: 16px;         /* Curvatura en las esquinas de la foto */
+    display: block;
+    margin: 0 auto;              /* Asegura el centrado de la imagen por sí misma */
+    object-fit: cover;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+/* Animación al pasar el mouse */
+.tarjeta-bloque-blanco img:hover {
+    transform: scale(1.01); 
+}
+
+/* 5. TEXTO DE DESCRIPCIÓN INFERIOR */
+.tarjeta-bloque-blanco .descripcion {
+    font-family: 'Arial', sans-serif;
+    color: #555555;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-top: 25px;
+    margin-bottom: 0;
+}
+
+/* 6. RESPONSIVO PARA CELULARES */
+@media (max-width: 480px) {
+    .tarjeta-bloque-blanco {
+        padding: 20px;
+    }
+    .tarjeta-bloque-blanco h2 {
+        font-size: 22px;
+        margin-bottom: 15px;
+    }
+    .tarjeta-bloque-blanco .descripcion {
+        font-size: 14px;
+    }
+}

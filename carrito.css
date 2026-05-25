@@ -1,0 +1,232 @@
+/*
+configuracion inicial
+ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+
+body {
+    background-color: #f7f4ee; /* Color crema de fondo idéntico a tu captura */
+    color: #333333;
+    min-height: 100vh;
+}
+
+/* Barra superior blanca de retorno */
+.header-retorno {
+    background-color: #ffffff;
+    width: 100%;
+    padding: 18px 20px;
+    display: flex;
+    justify-content: center;
+    border-bottom: 1px solid #eae6df;
+}
+
+.btn-volver {
+    text-decoration: none;
+    color: #000000;
+    font-size: 0.85rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: opacity 0.2s;
+}
+
+.btn-volver:hover {
+    opacity: 0.7;
+}
+
+/* Contenedor General */
+.carrito-main-container {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 40px 20px 60px 20px;
+}
+
+/* Título de revista serifado */
+.titulo-carrito {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 2.1rem;
+    color: #1c2826; /* Tono oscuro orgánico */
+    text-align: center;
+    margin-bottom: 40px;
+    font-weight: 500;
+}
+
+/* Estructura de dos columnas */
+.carrito-layout {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+/* 
+   CARRITO VACÍO
+    */
+.seccion-carrito-lista {
+    flex: 2; /* Ocupa más espacio */
+}
+
+.caja-blanca-carrito {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 30px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+}
+
+/* Recuadro gris con borde discontinuo */
+.contenedor-vacio-punteado {
+    border: 1px dashed #cccccc;
+    border-radius: 4px;
+    padding: 60px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.icono-cesta-wrapper {
+    margin-bottom: 15px;
+}
+
+.icono-cesta {
+    font-size: 3rem;
+    color: #cccccc; /* Gris suave para el icono */
+}
+
+.texto-vacio {
+    font-size: 0.95rem;
+    color: #444444;
+    margin-bottom: 20px;
+}
+
+/* Botón negro rectangular */
+.btn-ir-catalogo {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #000000;
+    color: #ffffff;
+    padding: 14px 35px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    transition: background-color 0.2s;
+}
+
+.btn-ir-catalogo:hover {
+    background-color: #222222;
+}
+
+/* 
+    RESUMEN DE COMPRA
+    */
+.seccion-resumen-pago {
+    flex: 1; /* Columna más angosta */
+    min-width: 320px;
+}
+
+.caja-blanca-resumen {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 35px 30px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+    display: flex;
+    flex-direction: column;
+}
+
+.titulo-resumen {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #fdfdfd; /* Oculto o muy tenue en tu captura, lo dejamos limpio */
+    margin-bottom: 25px;
+}
+
+/* Líneas de desglose (Subtotal e IGV) */
+.linea-detalle {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.95rem;
+    color: #fcfcfc; /* Textos de desglose blanqueados/atenuados como en la imagen */
+    margin-bottom: 18px;
+}
+
+.linea-detalle .monto-atenuado {
+    color: #fbfbfb; 
+}
+
+/* Línea divisoria y bloque de Total */
+.linea-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #eae6df;
+    padding-top: 20px;
+    margin-bottom: 25px;
+}
+
+.label-total {
+    font-size: 1.15rem;
+    font-weight: bold;
+    color: #c9a054; /* Tono dorado/marrón claro del rótulo Total */
+}
+
+.monto-total {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #c9a054; /* Tono dorado idéntico para el S/ 0.00 */
+}
+
+/* Botón de acción principal */
+.btn-continuar-pago {
+    width: 100%;
+    background-color: #000000;
+    color: #ffffff;
+    border: none;
+    padding: 16px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    transition: background-color 0.2s;
+}
+
+.btn-continuar-pago:hover {
+    background-color: #222222;
+}
+
+/* Link inferior */
+.link-seguir-comprando {
+    text-align: center;
+    text-decoration: none;
+    color: #777777;
+    font-size: 0.9rem;
+    transition: color 0.2s;
+}
+
+.link-seguir-comprando:hover {
+    color: #000000;
+}
+
+
+
+/* responsivo */
+@media (max-width: 850px) {
+    .carrito-layout {
+        flex-direction: column;
+    }
+    
+    .seccion-carrito-lista, 
+    .seccion-resumen-pago {
+        width: 100%;
+    }
+}
+
+/* Agrega esto a tu archivo CSS (catalogo.css) */
+.btn-agregar * {
+    pointer-events: none;
+}
